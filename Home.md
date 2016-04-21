@@ -1,3 +1,7 @@
+**_PLEASE REPORT ANY BUGS YOU WILL FIND_**
+
+
+
 Welcome to the Bridge-OpenComputers wiki!
 
 This software was developed to connect two clients that have same keystring and allow them to communicate with strings.
