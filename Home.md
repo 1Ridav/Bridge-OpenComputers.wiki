@@ -33,4 +33,7 @@ http://computercraft.ru/topic/982-biblioteka-dlia-raboty-s-mobilnym-mostom-klien
 Android client
 http://computercraft.ru/topic/347-android-opencomputers/
 
+
+http://computercraft.ru/topic/1546-most-servernaia-chast/
+
 to be continued...
